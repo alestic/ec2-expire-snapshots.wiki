@@ -1,4 +1,3 @@
-# Installing on CentOS  / RHEL (yum) #
 
 Here is how to install the dependencies. *
 
