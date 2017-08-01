@@ -2,7 +2,7 @@
 Here is how to install the dependencies. *
 
 ```bash
-sudo yum install -y wget git perl perl-CPAN 
+sudo yum install -y gcc wget git perl perl-CPAN 
 
 # Grab everything that's available from EPEL 7
 # see packages here: https://dl.fedoraproject.org/pub/epel/7/x86_64/repoview/letter_p.group.html
